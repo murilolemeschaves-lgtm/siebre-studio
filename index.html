@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siebre Studio Barber • Gabriel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f0f0f;
+      color: #eee;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(15,15,15,0.95);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #d4af37;
+    }
+    .nav-links {
+      display: flex;
+      gap: 30px;
+    }
+    .nav-links a {
+      color: #eee;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .hamburger {
+      display: none;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)), url('https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=1200') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    .hero-content h1 {
+      font-size: 4.5rem;
+      color: #d4af37;
+      margin-bottom: 10px;
+    }
+    .hero-content p {
+      font-size: 1.5rem;
+      margin-bottom: 30px;
+    }
+
+    section {
+      padding: 100px 5%;
+      text-align: center;
+    }
+    h2 {
+      font-size: 2.8rem;
+      margin-bottom: 50px;
+      color: #d4af37;
+    }
+
+    /* Serviços */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .service-card {
+      background: #1a1a1a;
+      padding: 35px 25px;
+      border-radius: 15px;
+      transition: all 0.3s;
+    }
+    .service-card:hover {
+      transform: translateY(-10px);
+      background: #222;
+    }
+
+    /* Botão WhatsApp */
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      padding: 16px 32px;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    footer {
+      background: #0a0a0a;
+      padding: 60px 5%;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hamburger { display: block; }
+      .nav-links {
+        position: fixed;
+        top: 70px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 70px);
+        background: #0f0f0f;
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        padding-top: 50px;
+        transition: 0.4s;
+      }
+      .nav-links.active { left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">SIEBRE STUDIO</div>
+    <div class="nav-links" id="navLinks">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#horarios">Horários</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <div class="hamburger" id="hamburger">☰</div>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <div class="hero-content">
+      <h1>SIEBRE STUDIO</h1>
+      <p>Barbearia Premium • Dois Vizinhos - PR</p>
+      <p style="font-size:1.3rem;">Com você, Gabriel</p>
+      <a href="https://wa.me/5546999188581" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Agendar Agora
+      </a>
+    </div>
+  </header>
+
+  <!-- Sobre -->
+  <section id="sobre">
+    <h2>Sobre o Gabriel</h2>
+    <p style="max-width: 700px; margin: 0 auto; font-size: 1.25rem; line-height: 1.8;">
+      Olá, sou o <strong>Gabriel</strong>, proprietário do Siebre Studio Barber.<br>
+      Especializado em cortes masculinos modernos e barba bem feita, com foco em qualidade e atendimento diferenciado.
+    </p>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" style="background:#1a1a1a;">
+    <h2>Nossos Serviços</h2>
+    <div class="services">
+      <div class="service-card">
+        <h3>Corte Masculino</h3>
+        <p>Degradê, tesoura, clássico e estilos modernos</p>
+      </div>
+      <div class="service-card">
+        <h3>Barba Completa</h3>
+        <p>Navalha, aparelho e acabamento perfeito</p>
+      </div>
+      <div class="service-card">
+        <h3>Pacote Corte + Barba</h3>
+        <p>O combo mais procurado com o melhor custo-benefício</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horários -->
+  <section id="horarios">
+    <h2>Horários de Funcionamento</h2>
+    <p><strong>Segunda a Sexta:</strong> 08:00h às 20:00h</p>
+    <p><strong>Sábado:</strong> 08:00h às 12:00h</p>
+    <p><strong>Domingo:</strong> Fechado</p>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" style="background:#1a1a1a;">
+    <h2>Entre em Contato</h2>
+    <a href="https://wa.me/5546999188581" target="_blank" class="btn-whatsapp">
+      <i class="fab fa-whatsapp"></i> Falar com Gabriel
+    </a>
+    <p style="margin-top: 30px; font-size: 1.1rem;">
+      R. Castro Alves, 659 - Centro<br>
+      Dois Vizinhos - PR • 85660-000
+    </p>
+  </section>
+
+  <footer>
+    <p><strong>Siebre Studio Barber</strong> • Gabriel</p>
+    <p>© 2026 - Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    // Menu mobile
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
